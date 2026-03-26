@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Julia
+Manifest.toml
+*.jl.cov
+
+# Pixi
+pixi.lock
+Manifest.toml

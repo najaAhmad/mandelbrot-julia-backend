@@ -1,0 +1,19 @@
+[workspace]
+authors = ["najaahma <ahmad-naja@hotmail.comd>"]
+channels = ["conda-forge"]
+name = "distributed_equation_solver"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.14.3,<3.15"
+pyqt6 = ">=6.8.1,<7"
+pyzmq = ">=27.1.0,<28"
+julia = ">=1.12.5,<1.13"
+zeromq = ">=4.3.5,<5"
+numpy = ">=2.4.3,<3"
+
+[pypi-dependencies]
+pyzmq = "*"
